@@ -1,0 +1,45 @@
+# NTI Flutter 2026 · ListView & GridView
+
+Session code from the NTI Flutter course (Youssef Hadwa · Timor).
+Every Dart file has comments that explain **what** each widget does and **why** we used it.
+
+## What's inside
+
+| App | Main widget | Files |
+|---|---|---|
+| **Contact App** | `ListView.builder` + `ListTile` | `contact_app.dart`, `contact_app_bar.dart`, `custom_list_view.dart`, `contact_model.dart` |
+| **News App** | `GridView.builder` + `Stack` + `Navigator.push` | `my_app.dart`, `content_body.dart`, `custom_item.dart`, `item_model.dart`, `detailes_screen.dart`, `custom_app_bar.dart` |
+| **Login Screen** | `Form` + `TextFormField` + validation | `login_screen.dart` |
+| **AnimatedContainer** (reference) | `AnimatedContainer` + `setState` | `animated_container.dart` |
+
+## How to run
+
+```bash
+flutter pub get
+flutter run
+```
+
+The app starts with the **Login screen**.
+
+- To open the **Contact App (ListView)**: in `lib/main.dart` change `runApp(MyApp());` to `runApp(ContactApp());`.
+- To open the **News grid (GridView)**: in `lib/my_app.dart` set `home:` to a `Scaffold` whose body is
+  `Column(children: [CustomAppBar(), ContentBody(itemsData: itemsData)])`.
+
+## Key ideas
+
+- **`.builder` constructors** build only the rows/cells visible on screen. Always give them an `itemCount` when the data is finite.
+- **Models** (`ItemModel`, `ContactModel`) keep related data together in one object.
+- **Small widgets** (`CustomItem`, `CustomListView`) keep each file short and reusable.
+- **`gridDelegate`** controls the grid layout: number of columns, spacing and the width/height ratio of each cell.
+- **`Navigator.push`** opens a new screen and passes data to it through its constructor.
+
+## 💪 Challenges
+
+1. **Contact App:** create a `List<ContactModel>` with 5 real contacts and show them in the `ListView` (use `itemCount`).
+2. **Contact App:** add a `Divider` between the rows using `ListView.separated`.
+3. **News App:** make the grid show **3** columns on wide screens and **2** on phones (hint: `MediaQuery.of(context).size.width`).
+4. **News App:** show the category image on the `DetailsScreen`, not only the title.
+5. **Login:** after a valid login, navigate to the News grid with `Navigator.pushReplacement`.
+
+---
+Made with 💙 by **Youssef Hadwa · Timor** for the NTI Flutter 2026 course.
