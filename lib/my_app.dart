@@ -6,6 +6,7 @@ import 'package:news_app/content_body.dart';
 import 'package:news_app/custom_app_bar.dart';
 import 'package:news_app/item_model.dart';
 import 'package:news_app/login_screen.dart';
+import 'package:news_app/xo_game.dart';
 
 class MyApp extends StatelessWidget {
   // The data shown in the GridView.
@@ -30,12 +31,21 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     // MaterialApp gives us Material Design, navigation (Navigator) and themes.
     return MaterialApp(
+      // Named routes: a map of route name -> screen builder.
+      // '/' is the first screen the app opens (it replaces `home:`).
+      routes: {
+        '/': (context) => LoginScreen(),
+
+        // The XO game screen, opened with Navigator.pushNamed(context, '/xoGame').
+        '/xoGame': (context) => XoGame(),
+      },
+
       // Hides the red "DEBUG" banner in the corner.
       debugShowCheckedModeBanner: false,
       // `home` is the first screen the user sees.
       // The app starts with the Login screen. To see the GridView directly, you can build a
       // Scaffold here with Column(children: [CustomAppBar(), ContentBody(itemsData: itemsData)]).
-      home:  LoginScreen(),
+      // home: LoginScreen(),
     );
   }
 }
