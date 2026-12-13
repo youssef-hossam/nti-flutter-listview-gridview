@@ -1,7 +1,14 @@
-# NTI Flutter 2026 · ListView & GridView
+# NTI Flutter 2026 · Session Code
 
 Session code from the NTI Flutter course (Youssef Hadwa · Timor).
 Every Dart file has comments that explain **what** each widget does and **why** we used it.
+
+## Sessions
+
+| Session | Topic | Docs |
+|---|---|---|
+| 02 · 10 Dec 2026 | ListView, GridView, Forms & validation | this README |
+| 03 · 13 Dec 2026 | **XO Game**: StatefulWidget, `setState`, named routes, passing data | [SESSION-03-XO-GAME.md](SESSION-03-XO-GAME.md) |
 
 ## What's inside
 
@@ -10,19 +17,21 @@ Every Dart file has comments that explain **what** each widget does and **why** 
 | **Contact App** | `ListView.builder` + `ListTile` | `contact_app.dart`, `contact_app_bar.dart`, `custom_list_view.dart`, `contact_model.dart` |
 | **News App** | `GridView.builder` + `Stack` + `Navigator.push` | `my_app.dart`, `content_body.dart`, `custom_item.dart`, `item_model.dart`, `detailes_screen.dart`, `custom_app_bar.dart` |
 | **Login Screen** | `Form` + `TextFormField` + validation | `login_screen.dart` |
+| **XO Game** | `StatefulWidget` + `setState` + named routes | `xo_game.dart`, `clickable_button.dart`, `login_screen.dart`, `my_app.dart` |
 | **AnimatedContainer** (reference) | `AnimatedContainer` + `setState` | `animated_container.dart` |
 
 ## How to run
 
 ```bash
+flutter create .      # only the first time: generates android/ios/web folders
 flutter pub get
 flutter run
 ```
 
-The app starts with the **Login screen**.
+The app starts with the **players screen** (`/`), which opens the **XO game** (`/xoGame`).
 
 - To open the **Contact App (ListView)**: in `lib/main.dart` change `runApp(MyApp());` to `runApp(ContactApp());`.
-- To open the **News grid (GridView)**: in `lib/my_app.dart` set `home:` to a `Scaffold` whose body is
+- To open the **News grid (GridView)**: in `lib/my_app.dart` set the `'/'` route to a `Scaffold` whose body is
   `Column(children: [CustomAppBar(), ContentBody(itemsData: itemsData)])`.
 
 ## Key ideas
