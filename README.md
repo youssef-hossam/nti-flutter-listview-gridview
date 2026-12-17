@@ -5,10 +5,14 @@ Every Dart file has comments that explain **what** each widget does and **why** 
 
 ## Sessions
 
+📒 Everything we built in the course (slides, code, tasks, Figma designs): **[COURSE-LOG.md](COURSE-LOG.md)**
+
 | Session | Topic | Docs |
 |---|---|---|
 | 02 · 10 Dec 2026 | ListView, GridView, Forms & validation | this README |
 | 03 · 13 Dec 2026 | **XO Game**: StatefulWidget, `setState`, named routes, passing data | [SESSION-03-XO-GAME.md](SESSION-03-XO-GAME.md) |
+| 17 Dec 2026 | **Islami**: native splash, onboarding with `introduction_screen`, assets, packages | [islami-onboarding/](islami-onboarding/) |
+| Dart · sessions 1–2 | **OOP Zoo system**: classes, enums, abstract, encapsulation, inheritance, composition | [dart-oop-zoo/](dart-oop-zoo/) |
 
 ## What's inside
 

@@ -1,0 +1,7 @@
+name: dart_oop_zoo
+description: NTI Flutter 2026 · Sessions 1-2 · OOP in Dart through a Zoo system.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
